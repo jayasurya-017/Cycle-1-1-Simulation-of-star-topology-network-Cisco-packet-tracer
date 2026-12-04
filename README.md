@@ -72,8 +72,8 @@ C:\> ipconfig /all
 ## C:\tracert www.saveetha.ac.in
 
 ## OUTPUT
----
-<img width="1088" height="796" alt="image" src="https://github.com/user-attachments/assets/39cc071d-feae-4f5e-b8a6-f2b7a155daf0" />
+<img width="872" height="886" alt="image" src="https://github.com/user-attachments/assets/91512323-2036-431f-b3e1-c22d96f1c1b9" />
+
 
 ## RESULT
 Thus the computers in same network are able to communicate with each other and the communication between them were verified
