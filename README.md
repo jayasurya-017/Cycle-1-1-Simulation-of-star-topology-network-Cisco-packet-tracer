@@ -1,7 +1,7 @@
 # Cycle-1-----1-Simulation-of-star-topology-network
 # 🖧 Network Simulation using Cisco Packet Tracer
-# NAME: ROGHITH S
-# REG NO:212223060228
+# NAME: jayasurya s
+# REG NO:212223065004
 
 ## 🎯 AIM
 To simulate a network with topology using Cisco Packet Tracer and verify connectivity between computers using ICMP.
